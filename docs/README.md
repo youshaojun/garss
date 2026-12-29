@@ -1,4 +1,4 @@
-# Github Actions Rss (garss, 嘎RSS! 已收集10个RSS源, 生成时间: 2026-12-28 09:53:21)
+# Github Actions Rss (garss, 嘎RSS! 已收集10个RSS源, 生成时间: 2026-12-29 12:05:57)
 
 信息茧房是指人们关注的信息领域会习惯性地被自己的兴趣所引导，从而将自己的生活桎梏于像蚕茧一般的「茧房」中的现象。
 
@@ -17,9 +17,9 @@
 2. 利用Github Actions, 搜集全部RSS的头版头条新闻标题和超链接, 并自动更新到首页,当天最新发布的文章会出现🌈 标志
 
 邮件内容区开始>
-<h2>新蒸熟2个小蛋糕🍰(文章) 生产时间 2026-12-28 09:53:21 保质期24小时</h2>
+<h2>新蒸熟1个小蛋糕🍰(文章) 生产时间 2026-12-29 12:05:57 保质期24小时</h2>
 
-<div style='line-height:3;background-color:#FAF6EA;' ><a href='https://www.appinn.com/faxian-top10-2652/' style="line-height:2;text-decoration:none;display:block;color:#584D49;">🌈 ‣ 发现频道：5款大家发现的好评软件[2026年第52期] | 第1篇</a></div><div style='line-height:3;' ><a href='https://free.apprcn.com/limited-time-get-steam-game-memology-goyda-for-free-4/' style="line-height:2;text-decoration:none;display:block;color:#584D49;">🌈 ‣ 限时免费获取 Steam 游戏 MEMOLOGY: GOYDA[Windows] | 第2篇</a></div>
+<div style='line-height:3;background-color:#FAF6EA;' ><a href='https://masuit.net/p36' style="line-height:2;text-decoration:none;display:block;color:#584D49;">🌈 ‣ 买正版软件，上数码荔枝！ | 第1篇</a></div>
 
 <邮件内容区结束
 
@@ -32,9 +32,9 @@
 | <div id="S002" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S002.png" width="30px" style="width:30px;height: auto;"/><br><span>S002</span></div> | 精品MAC应用分享 | 精品MAC应用分享，每天分享大量mac软件，为您提供优质的mac软件,免费软件下载服务 |  [‣ Widgetter 2.6.0 桌面空间管理的最佳助手 \| 2026-12-27](https://xclient.info/s/widgetter.html)<br/>[‣ Video Converter X 1.3.10 多媒体格式转换 \| 2026-12-27](https://xclient.info/s/video-converter-x.html) | [订阅地址](https://xclient.info/feed) | 
 | <div id="S003" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S003.png" width="30px" style="width:30px;height: auto;"/><br><span>S003</span></div> | 老殁 | 免费推荐优秀软件 |  [暂无法通过爬虫获取信息, 点击进入源网站主页](https://www.mpyit.com) | [订阅地址](https://www.mpyit.com/feed) |
 | <div id="S004" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S004.png" width="30px" style="width:30px;height: auto;"/><br><span>S004</span></div> | 鹏少资源网 | 专注于精品软件收录分享 |   [暂无法通过爬虫获取信息, 点击进入源网站主页](https://www.jokerps.com) | [订阅地址](https://www.jokerps.com/feed) |
-| <div id="S005" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S005.png" width="30px" style="width:30px;height: auto;"/><br><span>S005</span></div> | 小众软件 | 分享免费、小巧、实用、有趣、绿色的软件 | [‣ 发现频道：5款大家发现的好评软件\[2026年第52期\] 🌈 2026-12-28](https://www.appinn.com/faxian-top10-2652/)<br/>[‣ Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二 🌈 2026-12-28](https://www.appinn.com/obsidian-2026/) | [订阅地址](https://www.appinn.com/feed/) | 
-| <div id="S006" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S006.png" width="30px" style="width:30px;height: auto;"/><br><span>S006</span></div> | 懒得勤快的博客 | 懒得勤快，互联网分享精神，勤于发现，乐于分享 |  [‣ 机箱风扇控制器——Fan Control v291 \| 2026-12-25](https://masuit.net/1553) | [订阅地址](https://masuit.com/rss) |
-| <div id="S007" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S007.png" width="30px" style="width:30px;height: auto;"/><br><span>S007</span></div> | 反斗限免 | 反斗软件旗下软件限免资讯网站 |  [‣ 限时免费获取 Steam 游戏 MEMOLOGY: GOYDA\[Windows\] 🌈 2026-12-28](https://free.apprcn.com/limited-time-get-steam-game-memology-goyda-for-free-4/)<br/>[‣ 限时免费获取游戏 Exit Limbo: Opening\[Windows\] 🌈 2026-12-28](https://free.apprcn.com/limited-time-get-game-exit-limbo-opening-for-free/) | [订阅地址](https://free.apprcn.com/feed/) | 
+| <div id="S005" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S005.png" width="30px" style="width:30px;height: auto;"/><br><span>S005</span></div> | 小众软件 | 分享免费、小巧、实用、有趣、绿色的软件 | [‣ 知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件 \| 2026-12-28](https://www.appinn.com/eztv-hacked-malware/)<br/>[‣ 17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历 \| 2026-12-28](https://www.appinn.com/desktopwallpaper-3-26/) | [订阅地址](https://www.appinn.com/feed/) | 
+| <div id="S006" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S006.png" width="30px" style="width:30px;height: auto;"/><br><span>S006</span></div> | 懒得勤快的博客 | 懒得勤快，互联网分享精神，勤于发现，乐于分享 |  [‣ 快速、现代、信息丰富的 Windows 任务管理器——Argus 0.10多语言版 \| 2026-12-27](https://masuit.net/1525)<br/>[‣ 买正版软件，上数码荔枝！ \| 2026-12-27](https://masuit.net/p36) | [订阅地址](https://masuit.com/rss) |
+| <div id="S007" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/S007.png" width="30px" style="width:30px;height: auto;"/><br><span>S007</span></div> | 反斗限免 | 反斗软件旗下软件限免资讯网站 |  [‣ ThunderSoft Watermark Remover - 水印清除工具\[Windows\]\[$29.95→0\] \| 2026-12-28](https://free.apprcn.com/thundersoft-watermark-remover-8/)<br/>[‣ 限时免费获取音频插件 FreeBasser\[Windows、macOS\]\[$39→0\] \| 2026-12-28](https://free.apprcn.com/limited-time-get-freebasser-for-free/) | [订阅地址](https://free.apprcn.com/feed/) | 
 | S008 | 异次元软件世界  | 极具人气和特色的软件网站！专注于推荐优秀软件、APP应用和互联网资源，每篇图文评测都极其用心，并提供大量软件资源下载。 | [暂无法通过爬虫获取信息, 点击进入源网站主页](https://rsshub.v2fy.com)  |  [订阅地址](https://rsshub.v2fy.com/iplay/home) |  
 | <h2 id="活着的个人独立博客">活着的个人独立博客</h2> |  |   |  |
 | <div id="B001" style="text-align: center;"><img src="https://cdn.jsdelivr.net/gh/zhaoolee/garss/_media/favicon/B001.png" width="30px" style="width:30px;height: auto;"/><br><span>B001</span></div> |  阮一峰的网络日志 | 一个科技博客，讲解的知识通俗易懂 |  [‣ 科技爱好者周刊（第 425 期）：数学末日 \| 2026-12-25](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)<br/>[‣ 科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome \| 2026-12-25](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html) | [订阅地址](http://www.ruanyifeng.com/blog/atom.xml) |
